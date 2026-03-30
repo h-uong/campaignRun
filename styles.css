@@ -1,0 +1,404 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  font-size: 1rem;
+  color: #222222;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.fixed-logo {
+  position: fixed;      
+  top: 10px;          
+  left: 15px;          
+  width: auto;         
+  height: 90px;         
+  z-index: 2000;       
+}
+
+.inline-img {
+    float: left;
+    width: 50px;
+    margin-right: 0px;
+}
+
+.text-hero {
+    font-family: sans-serif;
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: .9;
+    margin: 0; 
+}
+
+.text-title {
+    font-family: sans-serif;
+    font-size: 2.375rem;
+    font-weight: bold;
+    margin: 0 0 30px 0;
+}
+
+.story-title {
+    font-family: sans-serif;
+    font-size: 2.375rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.story-subtitle {
+    font-family: inter;
+    font-size: 1rem;
+    font-weight: regular;
+    margin-bottom: 5px;
+}
+
+.text-subtitle {
+    font-family: sans-serif;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+}
+
+.text-body {
+    font-family: inter;
+    font-size: 1rem;
+    font-weight: regular;
+}
+
+
+.spacingY {
+    line-height: 2.2;
+}
+
+.text-med {
+    font-weight: 600;
+}
+
+.quote {
+    font-family: 'archivo black';
+    font-size: 3.5rem;
+    color: #E0119D;
+}
+
+.button-style {
+    padding: 15px 20px;
+    height: 20px;
+    background-color: #E0119D;
+    font-family: Inter, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #F5F5F5;
+    text-decoration: none;
+    border-radius: 25px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.donate {
+    background-color: #FFD91B;
+    color: #E31837;
+}
+
+
+.button-style:focus, 
+.button-style:hover {
+    border: 3px solid #E0119D;
+    color: #E0119D;
+    font-weight: 900;
+    background-color: #ffffff;
+    cursor: url('cancerRibbon.svg'), pointer;
+} 
+
+.donate:focus,
+.donate:hover {
+    border: 3px solid #E31837;
+    color: #E31837;
+    cursor: url('3Dheart_icon.svg'), pointer;
+}
+
+.vertical {
+    width: 333px;
+    text-align: left;
+    margin-top: 10px;
+    margin-bottom: 80px;
+    margin-left: 30px;
+}
+
+.cta {
+    width: 450px;
+    display: block;
+    align-content: center;
+    margin-top: 0;
+    margin-bottom: 80px;
+    margin-right: 30px;
+}
+
+.logos {
+    text-align: center;
+}
+
+.box {
+    width: 800px;
+    text-align: center;
+    margin-left: 50px;
+}
+
+.hero {
+   margin-left: 75px; 
+}
+
+.img-hero {
+    width: 305px;
+    height: 420px;
+    border-radius: 25px;
+    background-color: #E31837;
+    margin-left: 30px;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.img-hero2 {
+    width: 150px;
+    height: 200px;
+    border-radius: 25px;
+    background-color: #E31837;
+
+    margin: 15px -5px;   
+}
+
+.img-hero3 {
+    width: 300px;
+    height: 180px;
+    border-radius: 25px;
+    background-color: #E31837;
+
+    margin: 15px 10px;   
+}
+
+.story-bg {
+    display: block;
+
+    margin-bottom: 200px;
+    margin-left: 20px;
+ 
+    z-index: -1;    
+}
+
+.img-story {
+
+    width: 210px;
+    height: 155px;
+    border-radius: 25px;
+    background-color: #E31837;
+  
+    object-fit: cover;  
+}
+
+.xBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    margin: 50px 50px 80px 50px;
+}
+
+.mission-desc {
+    width: 360px;
+    text-align: justify;
+}
+
+
+.sectionBox {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 5px;
+    background-color: #F7BADB;
+    width: 800px;
+    height: 305px;
+    border-radius: 25px;
+}
+
+.storyTime {
+    display: block;
+    width: 420px;
+    text-align: left;
+    margin: 5px 0px 30px 80px;
+}
+
+.storyBox {
+    margin-top: 5px;
+    text-align: center;
+    background-color: #ffffff;
+    width: 420px;
+    height: 350px;
+    border-radius: 25px;
+    border: 2px solid#F7BADB;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+    padding: 10px 20px;
+}
+
+.how {
+    background-color: #FFE666;  
+}
+
+.contentWidth {
+    width: 200px;
+    margin-top: 40px;
+}
+
+.icon {
+    height: 80px;
+}
+
+.logoCIBC {
+    height: 40px;
+    margin-bottom: 5px;
+}
+
+/* REGISTER PAGE */
+.landing {
+    padding-top: 150px;
+    margin: auto;
+    display:inline-block;
+    direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.landing h1 {
+  margin-bottom: 20px;
+  max-width: 600px;
+}
+
+.landing p {
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.footer {
+  width: 800px;
+  margin: auto;
+  padding-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+    
+}
+
+
+
+/* SCROLL SYSTEM */
+.scroll-wrapper {
+  height: 600vh;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.horizontal {
+  display: flex;
+  width: 600vw;
+  height: 100%;
+}
+
+.panel {
+  width: 100%;
+  height: 100%;
+
+  /* width: 100vw;
+  height: 100vh; */
+  flex-shrink: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+/* Always visible */
+.panel:first-child,
+.panel:last-child {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.panel {
+  opacity: 0;
+  transform: translateX(45px);
+  transition-duration: 2s;
+  transition: 
+    opacity .8s cubic-bezier(0.42, 0, 0.75, 1),
+    transform .8s cubic-bezier(0.42, 0, 0.75, 1);
+}
+
+.panel.in-view {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* TRACK (IMPORTANT FIX HERE) */
+.track {
+  position: fixed;
+  bottom: 30px;
+  left: 5%;
+  width: 92%;
+  height: 6px;
+  background: #ddd;
+  border-radius: 4px;
+  z-index: 1000;
+}
+
+/* RUNNER */
+.runner {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.runner img {
+  width: 40px;
+  transform: translateY(-18px);
+}
+
+/* MILESTONES */
+.milestone {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  
+  width: 10px;
+  height: 10px;
+  background: #bbb;
+  border-radius: 50%;
+  
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* LABEL ABOVE DOT */
+.milestone::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  font-size: 12px;
+  white-space: nowrap;
+  color: #333;
+}
+
+/* ACTIVE */
+.milestone.active {
+  background: #E31837;
+  transform: translate(-50%, -50%) scale(1.4);
+}
+
+/* HOVER */
+.milestone:hover {
+  transform: translate(-50%, -50%) scale(1.6);
+}
